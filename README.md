@@ -39,7 +39,7 @@ Zero external requests apart from the font.
 
 ## Run it
 
-Open `index.html`. That's it.
+Open `index.html`. That's it, nothing else.
 
 ## Host your own
 

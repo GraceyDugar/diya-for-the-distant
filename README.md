@@ -12,7 +12,7 @@
 
 ## Why I built it
 
-I was alone on Diwali 2026. Lighting diyas is something you do with family, and I couldn't. So I built a place to light one for each person I was missing, and made it so anyone on their phone could do the same in under a minute and post it.
+I was alone on Diwali 2026. Lighting diyas is something you do with family, and I couldn't. So I built a place to light one for each person I was missing, and made it so anyone on their phone could do the same in under a minute and post it (reminding them of thier loved one).
 
 ## What it does
 
